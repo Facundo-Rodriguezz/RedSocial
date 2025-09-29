@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LostFriends</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    
+    <h1>LostFriends</h1>
+    <h2>¿Que estas pensando?</h2>
+     <form id="postForm" onsubmit="event.preventDefault(); postData()">
+        <label for="postTitle"></label>
+        <input type="text" id="postTitle" placeholder="Definilo con una palabra.." required>
+        <label for="postBody"></label>
+        <textarea type="text" id="postBody" placeholder="Compartinos que pensas.." required></textarea><br>
+        <button type="submit">Postear</button>
+    </form>
+    <ul id="postList"></ul>
+
+
+     
+
+    <script src="script.js"></script>
+</body>
+</html>
